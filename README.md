@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**99** solved · 73 problems · 4 labs · 22 math · 0 intuition
+**100** solved · 73 problems · 4 labs · 22 math · 1 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -121,6 +121,12 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Eigendecomposition and SVD](https://www.deep-ml.com/math-problems/16) | hard | 2026-09-18 | [solution](math/0016-eigendecomposition-and-svd) |
 | [KL Divergence](https://www.deep-ml.com/math-problems/25) | hard | 2026-10-20 | [solution](math/0025-kl-divergence) |
 | [Matrix Decompositions: LU and QR](https://www.deep-ml.com/math-problems/15) | hard | 2026-10-20 | [solution](math/0015-matrix-decompositions-lu-and-qr) |
+
+## Intuition
+
+| | Difficulty | Solved | |
+| --- | --- | --- | --- |
+| [Grade calculator](https://www.deep-ml.com/intuition/grade-calculator) | easy | 2026-12-15 | [solution](intuition/grade-calculator-grade-calculator) |
 
 ---
 
