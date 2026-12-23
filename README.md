@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**104** solved · 73 problems · 4 labs · 23 math · 4 intuition
+**105** solved · 73 problems · 4 labs · 23 math · 5 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -131,6 +131,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Average growth](https://www.deep-ml.com/intuition/average-growth) | easy | 2026-12-15 | [solution](intuition/average-growth-average-growth) |
 | [Grade calculator](https://www.deep-ml.com/intuition/grade-calculator) | easy | 2026-12-15 | [solution](intuition/grade-calculator-grade-calculator) |
 | [How wrong is the forecast?](https://www.deep-ml.com/intuition/how-wrong) | easy | 2026-12-23 | [solution](intuition/how-wrong-how-wrong-is-the-forecast) |
+| [Through the cloud](https://www.deep-ml.com/intuition/line-of-best-fit) | easy | 2026-12-23 | [solution](intuition/line-of-best-fit-through-the-cloud) |
 
 ---
 
